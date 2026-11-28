@@ -145,5 +145,5 @@ map bluemoon
 endmap
 
 map medium_green
-	minplayers 50
+	minplayers 55
 endmap
